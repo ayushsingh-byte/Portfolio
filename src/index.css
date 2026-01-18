@@ -1,0 +1,135 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap");
+
+@theme {
+  --color-primary: #050816;
+  --color-secondary: #aaa6c3;
+  --color-tertiary: #151030;
+  --color-black-100: #100d25;
+  --color-black-200: #090325;
+  --color-white-100: #f3f3f3;
+
+  --shadow-card: 0px 35px 120px -15px #211e35;
+
+  --breakpoint-xs: 450px;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  background-color: #050816;
+  color: white;
+  overflow-x: hidden;
+  width: 100%;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Custom Gradients and Utilities */
+.green-pink-gradient {
+  background: linear-gradient(135deg, #00cea8 0%, #bf61ff 100%);
+  box-shadow: 0 8px 32px rgba(191, 97, 255, 0.2);
+}
+
+.purple-gradient {
+  background: linear-gradient(135deg, #915eff 0%, #5a3fbd 100%);
+  box-shadow: 0 8px 32px rgba(145, 94, 255, 0.3);
+}
+
+.black-gradient {
+  background: linear-gradient(145deg, #434343 0%, #000000 100%);
+}
+
+.violet-gradient {
+  background: linear-gradient(90deg, #804dee 0%, rgba(60, 51, 80, 0) 100%);
+}
+
+.card-gradient {
+  background: linear-gradient(145deg, rgba(21, 16, 48, 0.98) 0%, rgba(16, 13, 37, 0.98) 100%);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(145, 94, 255, 0.15);
+}
+
+.bg-hero-pattern {
+  background-image: none;
+}
+
+.hash-span {
+  margin-top: -100px;
+  padding-bottom: 100px;
+  display: block;
+}
+
+/* Card Hover Effects */
+.card-img_hover {
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.card-img_hover:hover {
+  opacity: 1;
+}
+
+/* Premium Glow Effects */
+.glow-on-hover {
+  position: relative;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glow-on-hover::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: 24px;
+  padding: 2px;
+  background: linear-gradient(135deg, rgba(145, 94, 255, 0.4), rgba(191, 97, 255, 0.4));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+
+.glow-on-hover:hover::before {
+  opacity: 1;
+}
+
+.glow-on-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 60px rgba(145, 94, 255, 0.4),
+              0 10px 30px rgba(145, 94, 255, 0.3);
+}
+
+/* Smooth transitions */
+.transition-smooth {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Premium text shadows */
+.text-glow {
+  text-shadow: 0 0 40px rgba(145, 94, 255, 0.6),
+               0 0 20px rgba(145, 94, 255, 0.4);
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, #915eff 0%, #bf61ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}

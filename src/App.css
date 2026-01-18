@@ -1,0 +1,45 @@
+/* Portfolio App Styles */
+
+/* Additional component-specific styles can go here */
+.gradient-text {
+  background: linear-gradient(135deg, #915eff 0%, #bf61ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050816;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #915eff 0%, #5a3fbd 100%);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #bf61ff 0%, #915eff 100%);
+}
+
+/* Selection styling */
+::selection {
+  background: rgba(145, 94, 255, 0.3);
+  color: white;
+}
+
+::-moz-selection {
+  background: rgba(145, 94, 255, 0.3);
+  color: white;
+}
+
+/* Section Dividers */
+.section-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(145, 94, 255, 0.3) 50%, transparent 100%);
+  margin: 4rem 0;
+}
