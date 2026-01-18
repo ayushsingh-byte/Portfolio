@@ -131,7 +131,7 @@ const projects = [
                 color: "orange-text-gradient",
             },
         ],
-        image: "quantico", // placeholder
+        image: "https://i.postimg.cc/yxMKZYPT/Screenshot-2026-01-18-at-8-57-38-PM.png",
         source_code_link: "https://github.com/",
     },
     {
@@ -152,7 +152,7 @@ const projects = [
                 color: "pink-text-gradient",
             },
         ],
-        image: "honeypot", // placeholder
+        image: "https://i.postimg.cc/B6ZnS6Ys/Screenshot-2026-01-18-at-8-55-35-PM.png",
         source_code_link: "https://github.com/",
     },
     {
@@ -173,7 +173,7 @@ const projects = [
                 color: "pink-text-gradient",
             },
         ],
-        image: "lighthouse", // placeholder
+        image: "https://i.postimg.cc/jSJXcqht/Screenshot-2026-01-18-at-9-04-47-PM.png",
         source_code_link: "https://github.com/",
     },
     {
@@ -194,8 +194,35 @@ const projects = [
                 color: "pink-text-gradient",
             },
         ],
-        image: "ecommerce", // placeholder
+        image: "https://i.postimg.cc/mgQ9hPwC/Screenshot-2026-01-18-at-9-07-33-PM.png",
         source_code_link: "https://github.com/",
+    },
+];
+
+const testimonials = [
+    {
+        testimonial:
+            "I thought it was impossible to make a website as beautiful as our product, but Ayush proved me wrong.",
+        name: "Sara Lee",
+        designation: "CFO",
+        company: "Acme Co",
+        image: "https://randomuser.me/api/portraits/women/4.jpg",
+    },
+    {
+        testimonial:
+            "I've never met a web developer who truly cares about their clients' success like Ayush does.",
+        name: "Chris Brown",
+        designation: "COO",
+        company: "DEF Corp",
+        image: "https://randomuser.me/api/portraits/men/5.jpg",
+    },
+    {
+        testimonial:
+            "After Ayush optimized our website, our traffic increased by 50%. We can't thank them enough!",
+        name: "Lisa Wang",
+        designation: "CTO",
+        company: "456 Enterprises",
+        image: "https://randomuser.me/api/portraits/women/6.jpg",
     },
 ];
 
@@ -205,4 +232,4 @@ const contact = {
     phone: "+91 7466 077 218",
 };
 
-export { services, technologies, experiences, projects, contact };
+export { services, technologies, experiences, projects, testimonials, contact };

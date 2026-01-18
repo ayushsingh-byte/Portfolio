@@ -1,46 +1,55 @@
 import React from "react";
 import { Mail, Github, Linkedin } from "lucide-react";
+import { styles } from "../styles";
 
 const Footer = () => {
   return (
-    <footer className="w-full bg-primary/70 backdrop-blur-md">
-      <div className="max-w-7xl mx-auto px-6 py-16 md:py-20 grid grid-cols-1 md:grid-cols-3 gap-8">
-        <div>
-          <h4 className="text-white text-xl font-bold">Ayush | Portfolio</h4>
-          <p className="text-secondary mt-3 text-sm leading-relaxed">
-            Full-Stack Developer • Cyber Security • Cloud Architect
+    <footer className="w-full bg-black-200 pt-10 border-t border-white/10">
+      <div className={`max-w-7xl mx-auto ${styles.paddingX} py-16 flex flex-col md:flex-row justify-between gap-10`}>
+
+        {/* Left Side: Logo & Description */}
+        <div className="flex flex-col items-start max-w-sm">
+          <div className="bg-tertiary w-16 h-16 rounded-full flex justify-center items-center text-3xl mb-6 shadow-lg shadow-purple-500/20">
+            A
+          </div>
+          <p className="text-secondary text-lg leading-relaxed text-left">
+            Passionate about building secure, scalable, and user-centric digital experiences. Let's create something amazing together.
           </p>
         </div>
-        <div>
-          <h5 className="text-white font-semibold mb-3">Contact</h5>
-          <ul className="space-y-3 text-secondary">
-            <li className="flex items-center gap-3">
-              <Mail className="w-4 h-4 text-purple-400" />
-              <a href="mailto:your.email@example.com" className="hover:text-white transition-colors">your.email@example.com</a>
-            </li>
-            <li className="flex items-center gap-3">
-              <Github className="w-4 h-4 text-purple-400" />
-              <a href="https://github.com/yourhandle" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">github.com/yourhandle</a>
-            </li>
-            <li className="flex items-center gap-3">
-              <Linkedin className="w-4 h-4 text-purple-400" />
-              <a href="https://linkedin.com/in/yourhandle" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">linkedin.com/in/yourhandle</a>
-            </li>
-          </ul>
+
+        {/* Right Side: Links & Connect */}
+        <div className="flex flex-col md:flex-row gap-10 md:gap-20">
+          {/* Quick Links */}
+          <div className="flex flex-col items-start">
+            <h5 className="text-white font-bold text-2xl mb-6">Quick Links</h5>
+            <ul className="space-y-4 text-secondary text-lg">
+              <li><a href="#about" className="hover:text-white transition-colors">About</a></li>
+              <li><a href="#work" className="hover:text-white transition-colors">Work</a></li>
+            </ul>
+          </div>
+
+          {/* Connect */}
+          <div className="flex flex-col items-start md:items-end">
+            <h5 className="text-white font-bold text-2xl mb-6">Connect</h5>
+            <div className="flex gap-4">
+              <a href="https://github.com/ayushsingh-byte" target="_blank" rel="noreferrer" className="bg-tertiary p-4 rounded-full hover:bg-white/10 transition-colors group">
+                <Github className="w-6 h-6 text-white group-hover:text-purple-400 transition-colors" />
+              </a>
+              <a href="https://www.linkedin.com/in/ayush55/" target="_blank" rel="noreferrer" className="bg-tertiary p-4 rounded-full hover:bg-white/10 transition-colors group">
+                <Linkedin className="w-6 h-6 text-white group-hover:text-blue-400 transition-colors" />
+              </a>
+              <a href="mailto:secondayush3@gmail.com" className="bg-tertiary p-4 rounded-full hover:bg-white/10 transition-colors group">
+                <Mail className="w-6 h-6 text-white group-hover:text-red-400 transition-colors" />
+              </a>
+            </div>
+          </div>
         </div>
-        <div>
-          <h5 className="text-white font-semibold mb-3">Get in Touch</h5>
-          <p className="text-secondary text-sm mb-4">Prefer email? Reach out directly.</p>
-          <a
-            href="mailto:your.email@example.com"
-            className="inline-block purple-gradient text-white font-bold px-5 py-3 rounded-xl shadow-2xl hover:scale-105 transition-transform"
-          >
-            Contact Me
-          </a>
-        </div>
+
       </div>
-      <div className="mt-6 pt-6 text-center text-secondary text-xs">
-        © {new Date().getFullYear()} Ayush. All rights reserved.
+      <div className="w-full bg-black-200 py-10 flex flex-col items-center border-t border-white/10">
+        <p className="text-secondary text-base">
+          © {new Date().getFullYear()} Ayush. All rights reserved.
+        </p>
       </div>
     </footer>
   );

@@ -7,31 +7,44 @@ import { services } from "../constants";
 import { SectionWrapper } from "../hoc";
 import { fadeIn, textVariant } from "../utils/motion";
 
-const ServiceCard = ({ index, title, icon }) => (
-    <Tilt className='w-full'>
-        <motion.div
-            variants={fadeIn("right", "spring", index * 0.5, 0.75)}
-            className='w-full green-pink-gradient p-[2px] rounded-[28px] shadow-2xl glow-on-hover'
-        >
-            <div
-                options={{
-                    max: 45,
-                    scale: 1,
-                    speed: 450,
-                }}
-                className='card-gradient rounded-[26px] py-12 px-14 min-h-[340px] flex justify-evenly items-center flex-col'
-            >
-                <div className="text-white font-bold text-[32px] bg-gradient-to-br from-purple-600 to-purple-900 p-10 rounded-full shadow-2xl shadow-purple-500/30 hover:shadow-purple-500/50 transition-all">
-                    Dev
-                </div>
+import { Code2, ShieldCheck, Smartphone, Database } from "lucide-react";
 
-                <h3 className='text-white text-[24px] font-bold text-center mt-6 leading-tight'>
-                    {title}
-                </h3>
-            </div>
-        </motion.div>
-    </Tilt>
-);
+const ServiceCard = ({ index, title, icon }) => {
+    const icons = {
+        web: Code2,
+        backend: ShieldCheck,
+        mobile: Smartphone,
+        creator: Database,
+    };
+
+    const IconComponent = icons[icon] || Code2;
+
+    return (
+        <Tilt className='w-full'>
+            <motion.div
+                variants={fadeIn("right", "spring", index * 0.5, 0.75)}
+                className='w-full green-pink-gradient p-[2px] rounded-[28px] shadow-2xl glow-on-hover'
+            >
+                <div
+                    options={{
+                        max: 45,
+                        scale: 1,
+                        speed: 450,
+                    }}
+                    className='card-gradient rounded-[26px] py-12 px-14 min-h-[340px] flex justify-evenly items-center flex-col'
+                >
+                    <div className="text-white font-bold bg-gradient-to-br from-purple-600 to-purple-900 p-6 rounded-full shadow-2xl shadow-purple-500/30 hover:shadow-purple-500/50 transition-all flex justify-center items-center">
+                        <IconComponent size={40} strokeWidth={2.5} />
+                    </div>
+
+                    <h3 className='text-white text-[24px] font-bold text-center mt-6 leading-tight'>
+                        {title}
+                    </h3>
+                </div>
+            </motion.div>
+        </Tilt>
+    );
+};
 
 const About = () => {
     return (

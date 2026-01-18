@@ -27,8 +27,8 @@ const Navbar = () => {
                     }}
                 >
                     {/* <img src={logo} alt='logo' className='w-9 h-9 object-contain' /> */}
-                    <div className='w-14 h-14 purple-gradient rounded-full flex items-center justify-center font-bold text-white shadow-2xl text-2xl hover:scale-110 transition-transform'>A</div>
-                    <p className='text-white text-[22px] font-bold cursor-pointer flex '>
+                    <div className='w-16 h-16 purple-gradient rounded-full flex items-center justify-center font-bold text-white shadow-2xl text-3xl hover:scale-110 transition-transform'>A</div>
+                    <p className='text-white text-[24px] font-bold cursor-pointer flex '>
                         Ayush &nbsp;
                         <span className='sm:block hidden'>| Portfolio</span>
                     </p>
@@ -39,9 +39,8 @@ const Navbar = () => {
                     {navLinks.map((link) => (
                         <li
                             key={link.id}
-                            className={`${
-                                active === link.title ? "text-white" : "text-secondary"
-                            } hover:text-white text-[19px] font-medium cursor-pointer transition-colors`}
+                            className={`${active === link.title ? "text-white" : "text-secondary"
+                                } hover:text-white text-[19px] font-medium cursor-pointer transition-colors`}
                             onClick={() => setActive(link.title)}
                         >
                             <a href={`#${link.id}`}>{link.title}</a>

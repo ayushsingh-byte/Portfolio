@@ -1,5 +1,5 @@
 import { BrowserRouter } from "react-router-dom";
-import { About, Contact, Experience, Hero, Navbar, Tech, Works, StarsCanvas, Footer } from "./components";
+import { About, Experience, Hero, Navbar, Tech, Works, StarsCanvas, Footer } from "./components";
 
 const App = () => {
   return (
@@ -10,14 +10,16 @@ const App = () => {
           <Navbar />
           <Hero />
         </div>
-        <div className='w-full flex flex-col items-center gap-32 md:gap-44 lg:gap-52'>
+        <div className='relative z-10 w-full flex flex-col items-center gap-32 md:gap-44 lg:gap-52'>
           <About />
           <Experience />
           <Tech />
           <Works />
         </div>
-        <div className='h-80 md:h-96 lg:h-[500px] w-full'></div>
-        <div className='w-full'>
+
+        <div className='h-[500px] w-full relative z-10 bg-transparent' />
+
+        <div className='w-full relative z-10'>
           <Footer />
         </div>
       </div>
