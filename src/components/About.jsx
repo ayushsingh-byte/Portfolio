@@ -6,6 +6,7 @@ import { styles } from "../styles";
 import { services } from "../constants";
 import { SectionWrapper } from "../hoc";
 import { fadeIn, textVariant } from "../utils/motion";
+import HackerText from "./HackerText";
 
 import { Code2, ShieldCheck, Smartphone, Database } from "lucide-react";
 
@@ -51,7 +52,7 @@ const About = () => {
         <div className='w-full flex flex-col items-center pb-12 md:pb-16'>
             <motion.div variants={textVariant()} className="text-center w-full">
                 <p className={styles.sectionSubText}>INTRODUCTION</p>
-                <h2 className={`${styles.sectionHeadText}`}>Overview.</h2>
+                <HackerText text="Overview." className={`${styles.sectionHeadText}`} />
             </motion.div>
 
             <motion.p

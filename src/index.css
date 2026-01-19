@@ -1,4 +1,17 @@
 @import "tailwindcss";
+
+@media (hover: hover) and (pointer: fine) {
+  body {
+    cursor: none;
+  }
+
+  a,
+  button,
+  [role="button"] {
+    cursor: none;
+  }
+}
+
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap");
 
 @theme {
@@ -99,6 +112,7 @@ body {
   padding: 2px;
   background: linear-gradient(135deg, rgba(145, 94, 255, 0.4), rgba(191, 97, 255, 0.4));
   -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
   -webkit-mask-composite: xor;
   mask-composite: exclude;
   opacity: 0;
@@ -112,7 +126,7 @@ body {
 .glow-on-hover:hover {
   transform: translateY(-8px);
   box-shadow: 0 20px 60px rgba(145, 94, 255, 0.4),
-              0 10px 30px rgba(145, 94, 255, 0.3);
+    0 10px 30px rgba(145, 94, 255, 0.3);
 }
 
 /* Smooth transitions */
@@ -123,7 +137,7 @@ body {
 /* Premium text shadows */
 .text-glow {
   text-shadow: 0 0 40px rgba(145, 94, 255, 0.6),
-               0 0 20px rgba(145, 94, 255, 0.4);
+    0 0 20px rgba(145, 94, 255, 0.4);
 }
 
 /* Gradient text */
@@ -132,4 +146,22 @@ body {
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+}
+
+/* Glassmorphism Utilities */
+.glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  border-radius: 12px;
+}
+
+.glass-panel {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
 }

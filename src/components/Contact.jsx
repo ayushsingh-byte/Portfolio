@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { EarthCanvas } from "./canvas"; // Ensure EarthCanvas is exported from canvas/index.js
 import { SectionWrapper } from "../hoc";
 import { slideIn } from "../utils/motion";
+import HackerText from "./HackerText";
 import { styles } from "../styles";
 
 const Contact = () => {
@@ -13,7 +14,7 @@ const Contact = () => {
                 className='flex-1 bg-tertiary p-8 rounded-2xl w-full max-w-2xl border border-purple-500/30 shadow-card mx-auto text-center'
             >
                 <p className={`${styles.sectionSubText} text-center`}>NEXT STEPS</p>
-                <h3 className={`${styles.sectionHeadText} text-center mb-8`}>Let's collaborate.</h3>
+                <HackerText text="Let's collaborate." className={`${styles.sectionHeadText} text-center mb-8`} />
 
                 <div className='space-y-6 text-secondary text-[17px] leading-[30px] font-medium'>
                     <p>

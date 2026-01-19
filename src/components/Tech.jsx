@@ -3,6 +3,7 @@ import React from "react";
 import { SectionWrapper } from "../hoc";
 import { technologies } from "../constants";
 import { styles } from "../styles";
+import HackerText from "./HackerText";
 import { Code, Smartphone, Globe, ShieldCheck, Network, Server, Cloud, Bug, Database, Apple } from "lucide-react";
 
 // Map technology tokens to colored Devicon SVG logos
@@ -66,7 +67,7 @@ const Tech = () => {
         <div className='w-full flex flex-col items-center text-center gap-10 pt-16 md:pt-24'>
             <div className='space-y-3'>
                 <p className={`${styles.sectionSubText}`}>TOOLS & STACK</p>
-                <h2 className={`${styles.sectionHeadText} text-center`}>Skills.</h2>
+                <HackerText text="Skills." className={`${styles.sectionHeadText} text-center`} />
             </div>
 
             <div className='flex flex-row flex-wrap justify-center gap-12 md:gap-14 py-4 md:py-8 max-w-7xl px-4'>

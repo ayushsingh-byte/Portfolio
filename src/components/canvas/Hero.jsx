@@ -32,8 +32,12 @@ const Computers = ({ isMobile }) => {
         rotation={[-0.01, -0.2, -0.1]}
       /> */}
             <mesh scale={isMobile ? 2.5 : 3}>
-                <boxGeometry args={[1, 1, 1]} />
-                <meshStandardMaterial color="#915EFF" wireframe />
+                <icosahedronGeometry args={[1, 1]} />
+                <meshStandardMaterial color="#915EFF" flatShading wireframe={true} />
+            </mesh>
+            <mesh scale={isMobile ? 2.5 : 3}>
+                <icosahedronGeometry args={[1, 1]} />
+                <meshStandardMaterial color="#915EFF" transparent opacity={0.2} flatShading />
             </mesh>
         </mesh>
     );

@@ -8,6 +8,7 @@ import { styles } from "../styles";
 import { SectionWrapper } from "../hoc";
 import { projects } from "../constants";
 import { fadeIn, textVariant } from "../utils/motion";
+import HackerText from "./HackerText";
 import { Github } from "lucide-react";
 
 const ProjectCard = ({
@@ -73,7 +74,7 @@ const Works = () => {
         <div className='w-full flex flex-col items-center space-y-12 md:space-y-16'>
             <motion.div variants={textVariant()} className="text-center w-full">
                 <p className={styles.sectionSubText}>MY WORK</p>
-                <h2 className={`${styles.sectionHeadText}`}>Projects.</h2>
+                <HackerText text="Projects." className={`${styles.sectionHeadText}`} />
             </motion.div>
 
             <div className='w-full flex justify-center px-6 md:px-12'>

@@ -11,6 +11,7 @@ import { styles } from "../styles";
 import { experiences } from "../constants";
 import { SectionWrapper } from "../hoc";
 import { textVariant } from "../utils/motion";
+import HackerText from "./HackerText";
 
 const ExperienceCard = ({ experience }) => {
     return (
@@ -24,7 +25,7 @@ const ExperienceCard = ({ experience }) => {
             }}
             contentArrowStyle={{ borderRight: "7px solid rgba(145, 94, 255, 0.5)" }}
             date={experience.date}
-            iconStyle={{ 
+            iconStyle={{
                 background: "linear-gradient(135deg, #915eff 0%, #5a3fbd 100%)",
                 boxShadow: "0 0 20px rgba(145, 94, 255, 0.6)",
             }}
@@ -65,9 +66,7 @@ const Experience = () => {
                 <p className={`${styles.sectionSubText}`}>
                     WHAT I HAVE DONE SO FAR
                 </p>
-                <h2 className={`${styles.sectionHeadText}`}>
-                    Work Experience.
-                </h2>
+                <HackerText text="Work Experience." className={`${styles.sectionHeadText}`} />
             </motion.div>
 
             <div className='flex flex-col w_full max-w-5xl'>
